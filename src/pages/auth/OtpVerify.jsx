@@ -8,7 +8,7 @@
  */
 import { useState } from "react";
 import { useNavigate, useLocation } from "react-router-dom";
-import { verifyOtp, resendOtp } from "../../api/authApi";
+import { resendOtp } from "../../api/authApi";
 import { useOtpTimer } from "../../hooks/useOtpTimer";
 
 function OtpVerify() {
@@ -19,9 +19,9 @@ function OtpVerify() {
   const { accountType } = location.state || {}; // "user" أو "merchant"
   const { secondsLeft, canResend, restart } = useOtpTimer();
 
-  const handleVerify = async () => {
-    const result = await verifyOtp(code);
-    if (!result.success) {
+  const handleVerify = () => {
+    // TEMP: كود ثابت 123456 لحد ما نفعل نظام OTP الحقيقي مع السيرفر
+    if (code !== "123456") {
       setError("رمز التحقق غير صحيح");
       return;
     }

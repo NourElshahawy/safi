@@ -1,29 +1,29 @@
 /**
  * Home.jsx
  * -----------------------------------------
- * الاستخدام: الصفحة الرئيسية. شغلها بس ترتيب الأقسام مع بعض - كل قسم
- * (CategoryList, LatestProductsSection...) هو component مستقل جوه components/ui/.
- * لو حبيت تعيد ترتيب الصفحة أو تحذف قسم، بتعدل هنا بس بسهولة.
+ * الاستخدام: الصفحة الرئيسية. فيها هيرو مؤقت،
+ * وبعدين هنضيف باقي الأقسام (CategoryList, LatestProducts...) واحد واحد.
  */
 import Navbar from "../../components/layout/Navbar";
-// الأقسام دي أمثلة - لازم تتعمل كـ components منفصلة جوه components/ui/
-// import CategoryList from "../../components/ui/CategoryList";
-// import LatestProductsSection from "../../components/ui/LatestProductsSection";
-// import BestSellersSection from "../../components/ui/BestSellersSection";
-// import DownloadAppSection from "../../components/ui/DownloadAppSection";
-// import FaqSection from "../../components/ui/FaqSection";
-// import Footer from "../../components/layout/Footer";
+import Footer from "../../components/layout/Footer";
 
 function Home() {
   return (
     <div>
       <Navbar />
+
+      <section className="hero-placeholder">
+        <h1>مستعمل لكن ثقة</h1>
+        <p>هنضيف هنا الهيرو الحقيقي بعدين</p>
+      </section>
+
       {/* <CategoryList />               نقطة 3، 5 في الـ PDF */}
       {/* <LatestProductsSection />      نقطة 4 */}
       {/* <BestSellersSection />         نقطة 6 */}
       {/* <DownloadAppSection />         نقطة 7 */}
       {/* <FaqSection />                 نقطة 8 */}
-      {/* <Footer />                     نقطة 9 */}
+
+      <Footer />
     </div>
   );
 }
