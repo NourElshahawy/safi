@@ -1,16 +1,31 @@
-# React + Vite
+<div align="center">
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Safi
 
-Currently, two official plugins are available:
+A React storefront front end with customer and merchant flows.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+<img src="https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61dafb" /> <img src="https://img.shields.io/badge/Vite-646cff?style=flat-square&logo=vite&logoColor=white" /> <img src="https://img.shields.io/badge/React_Router-ca4245?style=flat-square&logo=reactrouter&logoColor=white" /> <img src="https://img.shields.io/badge/Axios-5a29e4?style=flat-square&logo=axios&logoColor=white" />
 
-## React Compiler
+</div>
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+- **Customer:** home with product browsing and filters, product details, order details
+- **Merchant:** dashboard with sidebar and an add-product page
+- **Auth:** login, individual and merchant registration, merchant type selection, OTP verification
+- API layer with Axios (auth, products and orders)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech stack
+
+React 19, Vite, React Router, Axios.
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+## Author
+
+**Nour Elshahawy**, Frontend Developer · [Portfolio](https://portofolio-iota-beryl-15.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/nour-elshahawy-920a6b238/)
